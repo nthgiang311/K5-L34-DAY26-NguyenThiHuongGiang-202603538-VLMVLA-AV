@@ -1,0 +1,12 @@
+time,command,commit,solution_sha,outcome
+2026-12-12T21:39:29+07:00,predict A,3e60745,5f88c149bc3d,283 ký tự
+2026-12-12T21:39:30+07:00,predict B,3e60745,5f88c149bc3d,288 ký tự
+2026-12-12T21:40:12+07:00,tau,3e60745,5f88c149bc3d,"lần 1, chọn tau 0.4, eval 5/5, 39 s"
+2026-12-12T21:40:58+07:00,guard,3e60745,5f88c149bc3d,"lần 1, chọn contract, eval 3/5, 45 s"
+2026-12-12T21:41:06+07:00,predict C,3e60745,5f88c149bc3d,331 ký tự
+2026-12-12T21:41:07+07:00,predict E,3e60745,5f88c149bc3d,327 ký tự
+2026-12-12T21:43:08+07:00,stale,3e60745,5f88c149bc3d,"lần 1, 121 s"
+2026-12-12T21:44:22+07:00,handback,3e60745,5f88c149bc3d,"lần 1, 25/25 eval tới đích, 73 s"
+2026-12-12T21:45:42+07:00,guard --fallback,3e60745,5f88c149bc3d,"lần 2, chọn contract, eval 3/5, 76 s"
+2026-12-12T21:45:52+07:00,window,3e60745,5f88c149bc3d,W0.5:P0.18/R0.53 W1:P0.10/R0.58 W2:P0.05/R0.58 W3:P0.03/R0.58
+2026-12-12T21:46:05+07:00,jerk,3e60745,5f88c149bc3d,blend0:94.87 blend0.5:11.95
